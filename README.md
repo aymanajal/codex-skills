@@ -19,7 +19,7 @@
 1. 克隆本仓库：
 
    ```bash
-   git clone https://github.com/aymanajal/ncc-expense-application-writeback.git
+   git clone https://github.com/aymanajal/codex-skills.git
    ```
 
 2. 将需要的技能目录复制或软链到 Codex 技能目录：
