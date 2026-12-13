@@ -1,0 +1,4 @@
+interface:
+  display_name: "NMC 停止实例"
+  short_description: "安全定位指定 NMC 实例，确认停止操作并回查最终运行状态"
+  default_prompt: "Use $nmc-stop-instance to stop the specified NMC instance and verify its final state."

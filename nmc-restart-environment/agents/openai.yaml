@@ -1,0 +1,4 @@
+interface:
+  display_name: "NMC 环境重启"
+  short_description: "Inventory and safely restart NMC nPart service groups"
+  default_prompt: "Use $nmc-restart-environment to inventory the requested NMC scope before any confirmed restart."

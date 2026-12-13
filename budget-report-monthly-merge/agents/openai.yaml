@@ -1,0 +1,3 @@
+interface:
+  display_name: "预算报表按月合并核对"
+  short_description: "按月合并管理费用和销售费用，核对各部门当月及累计报表数与公司数"

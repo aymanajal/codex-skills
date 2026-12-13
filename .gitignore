@@ -1,0 +1,7 @@
+**/cookies.json
+**/cookies*.txt
+**/.env
+**/.env.*
+**/*.session
+**/node_modules/
+**/.DS_Store
