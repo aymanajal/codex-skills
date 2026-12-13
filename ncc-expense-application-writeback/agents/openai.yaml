@@ -1,0 +1,3 @@
+interface:
+  display_name: "费用申请回写排查"
+  short_description: "排查申请单金额回写、执行记录及二次报销"
