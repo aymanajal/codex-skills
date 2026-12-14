@@ -8,7 +8,7 @@
 | --- | --- |
 | `budget-report-monthly-merge` | 月度预算报表合并 |
 | `dingtalk-worklog-export` | 钉钉工作日志导出 |
-| `ncc-expense-application-writeback` | NCC/YonBIP 费用申请回写异常排查 |
+| `ncc-expense-application-writeback` | NCC/YonBIP 费用申请回写及分摊刚性对照异常排查 |
 | `nmc-restart-environment` | NMC 环境重启自动化 |
 | `nmc-stop-instance` | NMC 实例停止自动化 |
 | `submit-attendance-correction` | 考勤异常修正辅助 |
